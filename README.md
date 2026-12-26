@@ -67,10 +67,10 @@ I like fixes you can see in a single example, from a photo that opens sideways t
 | [PDM #4003](https://github.com/pdm-project/pdm/pull/4003) | Fixed quoting of the PDM executable in Windows shell tasks. |
 | [ts-morph #1698](https://github.com/dsherret/ts-morph/pull/1698) | Recognized JSDoc added to inline members. |
 | [3D Camera #22](https://github.com/ShuaixinHuang/image-multiple-angles-3d-camera/pull/22) | Applied photo orientation consistently across previews and API output. |
-| [Basalt #4789](https://github.com/jesdga95/basalt/pull/4789) | Kept example links and lists intact in release notes. |
+| [Basalt #4798](https://github.com/jesdga95/basalt/pull/4798) | Made the streaming test client flag responses that end before the final event. |
 
 <p align="center">
-  <a href="https://github.com/search?q=author%3Aliugedragon+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="./assets/activity.png" width="100%" alt="68 public pull requests merged across 10 repositories as of December 26, 2026"></a>
+  <a href="https://github.com/search?q=author%3Aliugedragon+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="./assets/activity.png" width="100%" alt="69 public pull requests merged across 10 repositories as of December 26, 2026"></a>
 </p>
 
 <p align="center"><a href="https://github.com/liugedragon/screenshot-box/issues">Report a ScreenshotBox issue</a> · <a href="https://github.com/liugedragon?tab=repositories">Browse my projects →</a></p>

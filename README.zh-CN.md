@@ -67,10 +67,10 @@
 | [PDM #4003](https://github.com/pdm-project/pdm/pull/4003) | 修复 Windows 脚本任务中 PDM 可执行文件路径的引号处理。 |
 | [ts-morph #1698](https://github.com/dsherret/ts-morph/pull/1698) | 让工具正确识别添加到内联成员上的 JSDoc 注释。 |
 | [3D Camera #22](https://github.com/ShuaixinHuang/image-multiple-angles-3d-camera/pull/22) | 统一预览和 API 输出中的照片方向。 |
-| [Basalt #4789](https://github.com/jesdga95/basalt/pull/4789) | 避免发布说明生成器改写代码示例中的链接、误计示例列表项。 |
+| [Basalt #4798](https://github.com/jesdga95/basalt/pull/4798) | 让测试工具识别缺少结束事件、提前中断的流式响应。 |
 
 <p align="center">
-  <a href="https://github.com/search?q=author%3Aliugedragon+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="./assets/activity.png" width="100%" alt="68 public pull requests merged across 10 repositories as of December 26, 2026"></a>
+  <a href="https://github.com/search?q=author%3Aliugedragon+is%3Apr+is%3Amerged+is%3Apublic&type=pullrequests"><img src="./assets/activity.png" width="100%" alt="69 public pull requests merged across 10 repositories as of December 26, 2026"></a>
 </p>
 
 <p align="center"><a href="https://github.com/liugedragon/screenshot-box/issues">反馈截图资料盒问题</a> · <a href="https://github.com/liugedragon?tab=repositories">浏览我的项目 →</a></p>
